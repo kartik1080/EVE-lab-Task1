@@ -1,0 +1,203 @@
+┌──(kali㉿kali)-[~]
+└─$ ifconfig                      
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.202.128  netmask 255.255.255.0  broadcast 192.168.202.255
+        inet6 fe80::45b1:e46f:4489:9c46  prefixlen 64  scopeid 0x20<link>
+        ether 00:0c:29:51:a1:ab  txqueuelen 1000  (Ethernet)
+        RX packets 17  bytes 1302 (1.2 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 25  bytes 3214 (3.1 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 8  bytes 480 (480.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 8  bytes 480 (480.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+
+
+nmap -sS 192.168.202.0/24        
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2025-09-24 03:02 EDT
+Nmap scan report for 192.168.202.1
+Host is up (0.00047s latency).
+All 1000 scanned ports on 192.168.202.1 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 00:50:56:C0:00:08 (VMware)
+
+Nmap scan report for 192.168.202.2
+Host is up (0.00017s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: 00:50:56:EB:0F:86 (VMware)
+
+Nmap scan report for 192.168.202.254
+Host is up (0.00016s latency).
+All 1000 scanned ports on 192.168.202.254 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 00:50:56:EF:E3:20 (VMware)
+
+Nmap scan report for 192.168.202.128
+Host is up (0.0000050s latency).
+All 1000 scanned ports on 192.168.202.128 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Nmap done: 256 IP addresses (4 hosts up) scanned in 8.63 seconds
+
+
+Wire shark report
+
+No.     Time           Source                Destination           Protocol Length Info
+      1 0.000000000    VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 1: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      2 1.060417647    VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 2: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      3 2.005287301    VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 3: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      4 3.006865900    VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 4: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      5 8.615355502    VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 5: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      6 9.519577544    VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 6: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      7 10.517617120   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 7: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      8 11.644694448   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 8: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+      9 12.521638527   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 9: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     10 13.523211118   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 10: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     11 17.677165210   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 11: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     12 18.517623708   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 12: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     13 19.517634036   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 13: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     14 20.691141744   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 14: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     15 21.519622700   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 15: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     16 22.519536860   VMware_c0:00:08       Broadcast             ARP      60     Who has 192.168.202.2? Tell 192.168.202.1
+
+Frame 16: 60 bytes on wire (480 bits), 60 bytes captured (480 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: Broadcast (ff:ff:ff:ff:ff:ff)
+Address Resolution Protocol (request)
+
+No.     Time           Source                Destination           Protocol Length Info
+     17 47.275129788   192.168.202.1         239.255.255.250       SSDP     212    M-SEARCH * HTTP/1.1 
+
+Frame 17: 212 bytes on wire (1696 bits), 212 bytes captured (1696 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: IPv4mcast_7f:ff:fa (01:00:5e:7f:ff:fa)
+Internet Protocol Version 4, Src: 192.168.202.1, Dst: 239.255.255.250
+User Datagram Protocol, Src Port: 61434, Dst Port: 1900
+Simple Service Discovery Protocol
+
+No.     Time           Source                Destination           Protocol Length Info
+     18 48.286724322   192.168.202.1         239.255.255.250       SSDP     212    M-SEARCH * HTTP/1.1 
+
+Frame 18: 212 bytes on wire (1696 bits), 212 bytes captured (1696 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: IPv4mcast_7f:ff:fa (01:00:5e:7f:ff:fa)
+Internet Protocol Version 4, Src: 192.168.202.1, Dst: 239.255.255.250
+User Datagram Protocol, Src Port: 61434, Dst Port: 1900
+Simple Service Discovery Protocol
+
+No.     Time           Source                Destination           Protocol Length Info
+     19 49.290673158   192.168.202.1         239.255.255.250       SSDP     212    M-SEARCH * HTTP/1.1 
+
+Frame 19: 212 bytes on wire (1696 bits), 212 bytes captured (1696 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: IPv4mcast_7f:ff:fa (01:00:5e:7f:ff:fa)
+Internet Protocol Version 4, Src: 192.168.202.1, Dst: 239.255.255.250
+User Datagram Protocol, Src Port: 61434, Dst Port: 1900
+Simple Service Discovery Protocol
+
+No.     Time           Source                Destination           Protocol Length Info
+     20 50.301643596   192.168.202.1         239.255.255.250       SSDP     212    M-SEARCH * HTTP/1.1 
+
+Frame 20: 212 bytes on wire (1696 bits), 212 bytes captured (1696 bits) on interface eth0, id 0
+Ethernet II, Src: VMware_c0:00:08 (00:50:56:c0:00:08), Dst: IPv4mcast_7f:ff:fa (01:00:5e:7f:ff:fa)
+Internet Protocol Version 4, Src: 192.168.202.1, Dst: 239.255.255.250
+User Datagram Protocol, Src Port: 61434, Dst Port: 1900
+Simple Service Discovery Protocol
+
+
+
