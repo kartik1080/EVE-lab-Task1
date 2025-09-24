@@ -1,6 +1,6 @@
-# Network Recon POC
 
-**Author:** kartik kendulkar — 2025-09-24
+
+Author: kartik kendulkar — 2025-09-24
 
 Short: interface enumerate, nmap subnet SYN scan, and packet-capture proof on 192.168.202.0/24.
 
